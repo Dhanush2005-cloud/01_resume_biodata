@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Your Resume</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">My Portfolio</a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a class="active" href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="page-heading">
+    <p class="eyebrow">RESUME BUILDER</p>
+    <h1>Enter Your Details</h1>
+    <p>Fill in the information below to generate your resume.</p>
+  </section>
+
+  <section class="panel" id="formSection">
+    <form id="resumeForm">
+
+      <label>Full Name</label>
+      <input type="text" id="name" required>
+
+      <label>Email Address</label>
+      <input type="email" id="email" required>
+
+      <label>Career Objective</label>
+      <textarea id="objective" rows="3" required></textarea>
+
+      <label>Degree / Course</label>
+      <input type="text" id="degree" required>
+
+      <label>College Name</label>
+      <input type="text" id="college" required>
+
+      <label>Graduation Year</label>
+      <input type="text" id="year" required>
+
+      <label>Technical Skills</label>
+      <textarea id="skills" rows="3" required></textarea>
+
+      <label>Projects</label>
+      <textarea id="projects" rows="3" required></textarea>
+
+      <label>Achievements</label>
+      <textarea id="achievements" rows="3"></textarea>
+
+      <button class="button" type="submit">
+        Generate My Resume
+      </button>
+
+    </form>
+  </section>
+
+  <section class="panel" id="resumeOutput" hidden>
+    <h1>My Resume</h1>
+    <h2 id="outName"></h2>
+    <p id="outEmail"></p>
+
+    <h2>Career Objective</h2>
+    <p id="outObjective"></p>
+
+    <h2>Education</h2>
+    <p id="outDegree"></p>
+    <p id="outCollege"></p>
+    <p id="outYear"></p>
+
+    <h2>Technical Skills</h2>
+    <p id="outSkills"></p>
+
+    <h2>Projects</h2>
+    <p id="outProjects"></p>
+
+    <h2>Achievements</h2>
+    <p id="outAchievements"></p>
+
+    <button class="button" onclick="window.print()">
+      Print Resume
+    </button>
+
+    <button class="button" type="button" id="editResume">
+      Edit Details
+    </button>
+  </section>
+</main>
+
+<footer>Student Resume Builder</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">My Portfolio</a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a class="active" href="biodata.html">Bio-data</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="page">
+
+  <section class="page-heading">
+    <p class="eyebrow">PERSONAL INFORMATION</p>
+    <h1>Bio-data Form</h1>
+    <p>Enter your personal details below.</p>
+  </section>
+
+  <section class="panel" id="bioFormSection">
+
+    <form id="bioForm">
+
+      <label>Full Name</label>
+      <input type="text" id="bioName" required>
+
+      <label>Date of Birth</label>
+      <input type="date" id="bioDob" required>
+
+      <label>Gender</label>
+      <select id="bioGender" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Prefer not to say</option>
+      </select>
+
+      <label>Nationality</label>
+      <input type="text" id="bioNationality" required>
+
+      <label>Languages Known</label>
+      <input type="text" id="bioLanguages" required>
+
+      <label>Hobbies and Interests</label>
+      <textarea id="bioHobbies" rows="3"></textarea>
+
+      <label>Address</label>
+      <textarea id="bioAddress" rows="3" required></textarea>
+
+      <label>Email Address</label>
+      <input type="email" id="bioEmail" required>
+
+      <button type="submit" class="button">
+        Submit Bio-data
+      </button>
+
+    </form>
+  </section>
+
+  <section class="panel" id="bioOutput" hidden>
+
+    <h1>MY BIO-DATA</h1>
+
+    <dl class="bio-grid">
+      <dt>Name</dt>
+      <dd id="showName"></dd>
+
+      <dt>Date of Birth</dt>
+      <dd id="showDob"></dd>
+
+      <dt>Gender</dt>
+      <dd id="showGender"></dd>
+
+      <dt>Nationality</dt>
+      <dd id="showNationality"></dd>
+
+      <dt>Languages Known</dt>
+      <dd id="showLanguages"></dd>
+
+      <dt>Hobbies</dt>
+      <dd id="showHobbies"></dd>
+
+      <dt>Address</dt>
+      <dd id="showAddress"></dd>
+
+      <dt>Email</dt>
+      <dd id="showEmail"></dd>
+    </dl>
+
+    <button class="button" onclick="window.print()">
+      Print Bio-data
+    </button>
+
+    <button class="button" id="editBio" type="button">
+      Edit Details
+    </button>
+
+  </section>
+
+</main>
+
+<footer>Student Bio-data Builder</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
